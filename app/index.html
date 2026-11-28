@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NusaStat — Indonesia in numbers. Population, economy, health and education, every figure with its source and year (BPS and the Ministry of Health, 2024).">
+<title>NusaStat — Indonesia in Numbers</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">◉</span>
+    <span class="brand-name">NusaStat</span>
+    <span class="brand-sub">Indonesia in Numbers</span>
+  </a>
+  <div class="search-wrap">
+    <label class="visually-hidden" for="site-search">Search indicators, provinces and sectors</label>
+    <input id="site-search" type="search" placeholder="Search: poverty, GDP, West Java…" autocomplete="off">
+    <div id="search-results" class="search-results" hidden></div>
+  </div>
+  <nav id="main-nav" aria-label="Sections"></nav>
+</header>
+<main id="app"></main>
+<footer>
+  <p><strong>NusaStat</strong> — an independent, original statistics portal. Figures: BPS (Statistics Indonesia) and the Ministry of Health, 2024 unless noted. Not affiliated with BPS or any government body.</p>
+  <p><a href="#/sources">Sources &amp; methods</a> · All data checked 28 November 2026 · This site is static files and works offline.</p>
+</footer>
+</body>
+</html>
